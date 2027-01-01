@@ -1,0 +1,714 @@
+{
+  "brand": "Leone app",
+  "updated": "2027-01-01T16:26:37Z",
+  "failed_sources": [],
+  "channels": [
+    {
+      "id": "rai1",
+      "name": "Rai 1",
+      "epg": "Rai1.it",
+      "logo": "https://i.imgur.com/CAx7yRm.png",
+      "number": "1",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "rai2",
+      "name": "Rai 2",
+      "epg": "Rai2.it",
+      "logo": "https://i.imgur.com/zA0PTcs.png",
+      "number": "2",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "rai3",
+      "name": "Rai 3",
+      "epg": "Rai3.it",
+      "logo": "https://i.imgur.com/9kuQCIi.png",
+      "number": "3",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "rete4",
+      "name": "Rete 4",
+      "epg": "Rete.4.it",
+      "logo": "https://i.imgur.com/GWx2Fkl.png",
+      "number": "4",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(r4)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "canale5",
+      "name": "Canale 5",
+      "epg": "Canale.5.it",
+      "logo": "https://i.imgur.com/p6YdiR1.png",
+      "number": "5",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(c5)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8",
+          "source": "IPTV-ORG",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "italia1",
+      "name": "Italia 1",
+      "epg": "Italia.1.it",
+      "logo": "https://i.imgur.com/oCiOxBG.png",
+      "number": "6",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(i1)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8",
+          "source": "IPTV-ORG",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "tv8",
+      "name": "TV8",
+      "epg": "TV8.HD.it",
+      "logo": "https://i.imgur.com/xvoHVOU.png",
+      "number": "8",
+      "sources": [
+        {
+          "url": "https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "20 Mediaset",
+      "epg": "20.it",
+      "logo": "https://i.imgur.com/It13jwX.png",
+      "number": "20",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lb)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "rai4",
+      "name": "Rai 4",
+      "epg": "Rai4.it",
+      "logo": "https://i.imgur.com/XFkZRfv.png",
+      "number": "21",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966",
+          "source": "Sfiorini",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=746966",
+          "source": "IPTV-ORG",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "epg": "Iris.it",
+      "logo": "https://i.imgur.com/Ixz1BY3.png",
+      "number": "22",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(ki)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ki)/index.m3u8",
+          "source": "IPTV-ORG",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "rai5",
+      "name": "Rai 5",
+      "epg": "Rai5.it",
+      "logo": "https://i.imgur.com/Leu2zTO.png",
+      "number": "23",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "raimovie",
+      "name": "Rai Movie",
+      "epg": "RaiMovie.it",
+      "logo": "https://i.imgur.com/RKpO8CE.png",
+      "number": "24",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "raipremium",
+      "name": "Rai Premium",
+      "epg": "RaiPremium.it",
+      "logo": "https://i.imgur.com/RKI4nFy.png",
+      "number": "25",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "cielo",
+      "name": "Cielo",
+      "epg": "cielo.it",
+      "logo": "https://i.imgur.com/cPluF03.png",
+      "number": "26",
+      "sources": [
+        {
+          "url": "https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11219/cieloweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "tv2000",
+      "name": "TV 2000",
+      "epg": "TV2000.va",
+      "logo": "https://i.imgur.com/x7RaK3a.png",
+      "number": "28",
+      "sources": [
+        {
+          "url": "https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8",
+          "source": "Free-TV",
+          "status": "manifest"
+        }
+      ]
+    },
+    {
+      "id": "la5",
+      "name": "La 5",
+      "epg": "La.5.it",
+      "logo": "https://i.imgur.com/UNyJaho.png",
+      "number": "30",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(ka)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "cine34",
+      "name": "Cine34",
+      "epg": "Cine34.it",
+      "logo": "https://i.imgur.com/YyldwhI.png",
+      "number": "34",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(b6)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8",
+          "source": "IPTV-ORG",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "epg": "Focus.it",
+      "logo": "https://i.imgur.com/M4smqpF.png",
+      "number": "35",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(fu)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-fu/fu-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "topcrime",
+      "name": "Top Crime",
+      "epg": "Top.Crime.it",
+      "logo": "https://i.imgur.com/RFIwv9O.png",
+      "number": "39",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lt)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "boing",
+      "name": "BOING",
+      "epg": "Boing.it",
+      "logo": "https://i.imgur.com/niSlrqT.png",
+      "number": "40",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(kb)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-kb/kb-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "raigulp",
+      "name": "Rai Gulp",
+      "epg": "RaiGulp.it",
+      "logo": "https://i.imgur.com/lu1DPVb.png",
+      "number": "42",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "raiyoyo",
+      "name": "Rai YoYo",
+      "epg": "RaiYoyo.it",
+      "logo": "https://i.imgur.com/DRSa3ys.png",
+      "number": "43",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "cartoonito",
+      "name": "Cartoonito",
+      "epg": "Cartoonito.it",
+      "logo": "https://i.imgur.com/oK2DcDJ.png",
+      "number": "46",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(la)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-la/la-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "rainews24",
+      "name": "Rai News 24",
+      "epg": "RaiNews24.it",
+      "logo": "https://i.imgur.com/gdzGwB6.png",
+      "number": "48",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1",
+          "source": "Sfiorini",
+          "status": "restricted"
+        },
+        {
+          "url": "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8",
+          "source": "IPTV-ORG",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "italia2",
+      "name": "Italia 2",
+      "epg": "Italia.2.it",
+      "logo": "https://i.imgur.com/nq48sjO.png",
+      "number": "49",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(i2)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-i2/i2-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "tgcom24",
+      "name": "TGCOM 24",
+      "epg": "TGCom.it",
+      "logo": "https://i.imgur.com/xautVD8.png",
+      "number": "51",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(kf)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-kf/kf-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "raistoria",
+      "name": "Rai Storia",
+      "epg": "RaiStoria.it",
+      "logo": "https://i.imgur.com/K8y5q8x.png",
+      "number": "54",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "mediasetextra",
+      "name": "Mediaset Extra",
+      "epg": "Mediaset.Extra.it",
+      "logo": "https://i.imgur.com/mM8lopo.png",
+      "number": "55",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(kq)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/index.m3u8",
+          "source": "Free-TV",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "raiscuola",
+      "name": "Rai Scuola",
+      "epg": "RaiScuola.it",
+      "logo": "https://i.imgur.com/tmtJW6s.png",
+      "number": "57",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "raisport",
+      "name": "Rai Sport",
+      "epg": "RaiSport.it",
+      "logo": "https://i.imgur.com/xsGljsb.png",
+      "number": "58",
+      "sources": [
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5",
+          "source": "Free-TV",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025",
+          "source": "Sfiorini",
+          "status": "restricted"
+        },
+        {
+          "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358071",
+          "source": "Sfiorini",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "sportitaliasolocalcio",
+      "name": "Sportitalia SOLOCALCIO",
+      "epg": "SportitaliaSolocalcio.it",
+      "logo": "https://i.imgur.com/hu56Ya5.png",
+      "number": "58",
+      "sources": [
+        {
+          "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
+          "source": "Free-TV",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "twentyseven",
+      "name": "Twenty Seven",
+      "epg": "TwentySeven.it",
+      "logo": "https://cdn.jsdelivr.net/gh/sfiorini/IPTV-Italy/logos/twentyseven.png",
+      "number": "127",
+      "sources": [
+        {
+          "url": "https://live2-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(ts)/index.m3u8",
+          "source": "Sfiorini",
+          "status": "unknown"
+        },
+        {
+          "url": "https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd",
+          "source": "IPTV-ORG",
+          "status": "restricted"
+        }
+      ]
+    },
+    {
+      "id": "rai3bisfjk",
+      "name": "Rai 3 BIS FJK",
+      "epg": "Rai3.it",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",
+      "number": "",
+      "sources": [
+        {
+          "url": "https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8",
+          "source": "IPTV-ORG",
+          "status": "manifest"
+        }
+      ]
+    },
+    {
+      "id": "rai3friuliveneziagiulia",
+      "name": "Rai 3 Friuli Venezia Giulia",
+      "epg": "Rai3.it",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",
+      "number": "",
+      "sources": [
+        {
+          "url": "https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8",
+          "source": "IPTV-ORG",
+          "status": "manifest"
+        }
+      ]
+    },
+    {
+      "id": "rai3trentinoaltoadigebolzano",
+      "name": "Rai 3 Trentino-Alto Adige Bolzano",
+      "epg": "Rai3.it",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",
+      "number": "",
+      "sources": [
+        {
+          "url": "https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8",
+          "source": "IPTV-ORG",
+          "status": "manifest"
+        }
+      ]
+    },
+    {
+      "id": "rai3trentinoaltoadigetrento",
+      "name": "Rai 3 Trentino-Alto Adige Trento",
+      "epg": "Rai3.it",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",
+      "number": "",
+      "sources": [
+        {
+          "url": "https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8",
+          "source": "IPTV-ORG",
+          "status": "manifest"
+        }
+      ]
+    },
+    {
+      "id": "raisudtirol",
+      "name": "Rai Sudtirol",
+      "epg": "RaiSudtirol.it",
+      "logo": "https://i.imgur.com/Z3npd4M.png",
+      "number": "",
+      "sources": [
+        {
+          "url": "https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8",
+          "source": "IPTV-ORG",
+          "status": "manifest"
+        }
+      ]
+    },
+    {
+      "id": "sportitalia",
+      "name": "Sportitalia",
+      "epg": "Sportitalia.it",
+      "logo": "https://i.imgur.com/0CJGGgd.png",
+      "number": "",
+      "sources": [
+        {
+          "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
+          "source": "IPTV-ORG",
+          "status": "unknown"
+        }
+      ]
+    }
+  ]
+}
