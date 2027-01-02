@@ -1,6 +1,6 @@
 {
   "brand": "Leone app",
-  "updated": "2027-01-02T06:09:29Z",
+  "updated": "2027-01-02T13:42:06Z",
   "failed_sources": [],
   "channels": [
     {
@@ -706,7 +706,7 @@
         {
           "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
           "source": "IPTV-ORG",
-          "status": "unknown"
+          "status": "manifest"
         }
       ]
     }
